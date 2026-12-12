@@ -77,7 +77,8 @@ email_push:
 #   github_username/github_repo 仅在无法从 GITHUB_REPOSITORY / FCL_REPO 解析仓库时兜底；
 #   GitHub Actions 会自动提供 GITHUB_REPOSITORY，fork 后通常无需修改这两项。
 rss_subscribe:
-  enable: false`r`n  github_username: willow-god
+  enable: false
+  github_username: willow-god
   github_repo: Friend-Circle-Lite
   your_blog_url: https://blog.liushen.fun/
   email_template: "./templates/article_notify.html"
